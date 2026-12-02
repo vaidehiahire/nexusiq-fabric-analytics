@@ -153,6 +153,29 @@ Analyzes payment methods, order installments, freight costs, customer purchase f
 | Payments | 103,886 |
 | Reviews | 99,224 |
 
+## Project Screenshots
+
+### 1. Executive Overview
+![Executive Overview](screenshots/01_Executive_Overview.png)
+
+### 2. Product & Seller Performance
+![Product & Seller Performance](screenshots/02_Product_Seller_Performance.png)
+
+### 3. Customer & Delivery Insights
+![Customer & Delivery Insights](screenshots/03_Customer_Delivery_Insights.png)
+
+### 4. Marketplace Economics & Operations
+![Marketplace Economics & Operations](screenshots/04_Marketplace_Economics_Operations.png)
+
+### 5. Bronze Ingestion Pipeline
+![Bronze Ingestion Pipeline](screenshots/05_Bronze_Ingestion_Pipeline.png)
+
+### 6. Gold Layer Tables
+![Gold Layer Tables](screenshots/06_Gold_Layer_Tables.png)
+
+### 7. Semantic Model Relationships
+![Semantic Model Relationships](screenshots/07_Semantic_Model_Relationships.png)
+
 **Data quality:** Final Gold-layer audit checks passed for all eight analytical tables.
 
 ## Repository Structure
