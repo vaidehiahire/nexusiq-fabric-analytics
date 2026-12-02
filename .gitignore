@@ -29,3 +29,6 @@ Thumbs.db
 # Large local data files
 data/raw/
 data/processed/
+
+# Local Fabric Lakehouse backup
+data/lakehouse_backup/
