@@ -168,7 +168,7 @@ Analyzes payment methods, order installments, freight costs, customer purchase f
 ![Marketplace Economics & Operations](screenshots/04_Marketplace_Economics_Operations.png)
 
 ### 5. Bronze Ingestion Pipeline
-![Bronze Ingestion Pipeline](screenshots/05_Bronze_Ingestion_Pipeline.png)
+![Bronze Ingestion Pipeline](screenshots/05_Bronze_Ingestion_ForEach.png)
 
 ### 6. Gold Layer Tables
 ![Gold Layer Tables](screenshots/06_Gold_Layer_Tables.png)
